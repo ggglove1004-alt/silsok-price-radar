@@ -24,10 +24,21 @@ test('최저가 뱃지는 7일 이상 쌓이고 변동이 있을 때만', () => 
   assert.equal(stats([], 80, 100).discountRate, 20);
 });
 test('호출 한도 순환', () => {
-  assert.deepEqual(rotate([1, 2, 3], 2, 2), { items: [3, 1], next: 1 });
+  assert.deepEqual(rotate([1, 2, 3], 2, 2), [3, 1]);
 });
 test('쿠팡 서명 형식', () => {
   const h = authorization('GET', '/p', 'q=1', 'AK', 'SK', new Date('2026-12-16T01:02:03.456Z'));
   const sig = createHmac('sha256', 'SK').update('261216T010203ZGET/pq=1').digest('hex');
   assert.equal(h, `CEA algorithm=HmacSHA256, access-key=AK, signed-date=261216T010203Z, signature=${sig}`);
+});
+
+test('이전 상품은 가격대를 벗어나도 유지', () => {
+  assert.equal(pickOffer({ max: 100 }, [offer('a', 50), offer('b', 500)], 'b').id, 'b');
+});
+test('30일은 날짜로 자르고, 점 7개라도 하루치면 최저가 아님', () => {
+  const old = [['2026-10-01', 10], ['2026-12-01', 100], ['2026-12-10', 100], ['2026-12-16', 90]];
+  const s = stats(old, 90, undefined, '2026-12-16');
+  assert.equal(s.min30, 90);
+  assert.equal(s.isLowest, true);
+  assert.equal(stats([['2026-12-16', 90]], 90, 100, '2026-12-16').isLowest, false);
 });

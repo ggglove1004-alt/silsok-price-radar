@@ -19,7 +19,7 @@ export default {
     const query = new URLSearchParams({ keyword, limit: '10' }).toString();
     const json = await getJson(`${HOST}${PATH}?${query}`, () => ({
       Authorization: authorization('GET', PATH, query, process.env.COUPANG_ACCESS_KEY, process.env.COUPANG_SECRET_KEY),
-    }));
+    }), 1);   // 호출 한도가 작아 재시도하지 않는다
     if (String(json.rCode) !== '0') throw new Error(`coupang rCode=${json.rCode}`);
     return (json.data?.productData ?? []).map(p => ({
       id: String(p.productId), title: p.productName, price: Number(p.productPrice),

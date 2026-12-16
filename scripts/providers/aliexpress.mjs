@@ -10,14 +10,14 @@ export function sign(params, secret) {
 export default {
   id: 'aliexpress', label: '알리', affiliate: true,
   maxCalls: Number(process.env.ALIEXPRESS_MAX_CALLS || 120), delayMs: 500,
-  enabled: () => !!(process.env.ALIEXPRESS_APP_KEY && process.env.ALIEXPRESS_APP_SECRET),
+  enabled: () => !!(process.env.ALIEXPRESS_APP_KEY && process.env.ALIEXPRESS_APP_SECRET && process.env.ALIEXPRESS_TRACKING_ID),
   async search(keyword) {
     const params = {
       method: 'aliexpress.affiliate.product.query', app_key: process.env.ALIEXPRESS_APP_KEY,
       sign_method: 'sha256', timestamp: String(Date.now()), keywords: keyword,
       target_currency: 'KRW', target_language: 'KO', ship_to_country: 'KR', page_size: '10',
     };
-    if (process.env.ALIEXPRESS_TRACKING_ID) params.tracking_id = process.env.ALIEXPRESS_TRACKING_ID;
+    params.tracking_id = process.env.ALIEXPRESS_TRACKING_ID;
     params.sign = sign(params, process.env.ALIEXPRESS_APP_SECRET);
     const json = await getJson(`https://api-sg.aliexpress.com/sync?${new URLSearchParams(params)}`);
     const resp = json.aliexpress_affiliate_product_query_response?.resp_result;

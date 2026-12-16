@@ -24,6 +24,7 @@ jobs:
         with: { node-version: 22 }
       - run: npm test
       - name: 가격 갱신
+        id: update
         if: github.event_name != 'push'
         continue-on-error: true
         run: node scripts/update.mjs
@@ -33,8 +34,6 @@ jobs:
           ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
           ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
           ALIEXPRESS_TRACKING_ID: ${{ vars.ALIEXPRESS_TRACKING_ID }}
-          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
-          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
       - name: 갱신 결과 커밋
         if: github.event_name != 'push'
         run: |
@@ -48,3 +47,6 @@ jobs:
         with: { path: site }
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: 수집 실패 알림
+        if: steps.update.outcome == 'failure'
+        run: exit 1   # 배포는 하되 실행 결과는 빨간색으로

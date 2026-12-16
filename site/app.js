@@ -10,11 +10,12 @@ const won = v => v.toLocaleString('ko-KR') + '원';
 const when = s => new Date(s).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });
 const https = u => typeof u === 'string' && u.startsWith('https://');
 
-let db = { items: [] }, history = {}, category = '전체';
+let db = { items: [] }, history = {}, category = '전체', pushed = false;
+const STALE_MS = 5 * 864e5;   // scripts/lib/core.mjs 의 STALE_DAYS 와 같게
 
-// 대표 가격: 제휴 링크가 있는 곳 중 최저가, 없으면 전체 최저가
+// 대표 가격: 가장 싼 곳
 const offers = item => Object.entries(item.offers).sort(([, a], [, b]) => a.price - b.price);
-const best = item => (offers(item).find(([, o]) => o.affiliate) ?? offers(item)[0])[1];
+const best = item => offers(item)[0][1];
 
 function thumb(o, name) {
   const fallback = () => el('div', { class: 'thumb', 'aria-hidden': 'true' }, '🛍️');
@@ -29,7 +30,7 @@ const badges = o => el('div', {},
 
 function render() {
   const cats = ['전체', ...new Set(db.items.map(i => i.category))];
-  $('#chips').replaceChildren(...cats.map(c => el('button', { type: 'button', 'aria-pressed': String(c === category), onclick: () => { category = c; render(); } }, c)));
+  $('#chips').replaceChildren(...cats.map(c => el('button', { type: 'button', 'aria-pressed': String(c === category), onclick: () => { category = c; render(); $('#chips [aria-pressed=true]').focus(); } }, c)));
   const q = $('#q').value.trim().toLowerCase();
   const sorters = {
     discount: (a, b) => best(b).discountRate - best(a).discountRate,
@@ -42,7 +43,7 @@ function render() {
     .sort(sorters[$('#sort').value]);
   $('#grid').replaceChildren(...list.map(item => {
     const o = best(item);
-    return el('li', {}, el('button', { type: 'button', class: 'card', onclick: () => { location.hash = item.id; } },
+    return el('li', {}, el('button', { type: 'button', class: 'card', onclick: () => { pushed = true; location.hash = item.id; } },
       thumb(o, item.name), badges(o), el('span', { class: 'title' }, o.title), el('span', { class: 'price' }, won(o.price)),
       el('span', { class: 'muted' }, `${o.label} · ${when(o.updatedAt)}`)));
   }));
@@ -76,16 +77,20 @@ function route() {
   const d = $('#detail'), item = db.items.find(i => i.id === location.hash.slice(1));
   if (!item) { if (d.open) d.close(); return; }
   const sections = offers(item).map(([pid, o]) => el('section', { class: 'offer' },
-    el('h3', {}, `${o.label} · ${won(o.price)}`), el('p', { class: 'title' }, o.title), badges(o), chart(history[`${item.id}:${pid}`] ?? []),
+    el('h3', {}, `${o.label} · ${won(o.price)}`), el('p', { class: 'title' }, o.title), badges(o), chart(history[`${item.id}:${pid}:${o.productId}`] ?? []),
     el('div', { class: 'summary' }, ...[['현재가', o.price], ['30일 최저', o.min30], ['30일 평균', o.avg30]].map(([k, v]) => el('div', {}, el('div', { class: 'muted' }, k), el('b', {}, won(v))))),
     el('p', { class: 'muted' }, `${when(o.updatedAt)} 갱신 시점 기준이며 실제 가격과 다를 수 있습니다.`),
-    https(o.url) && el('a', { class: 'buy', href: o.url, target: '_blank', rel: o.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer' },
+    db.mode === 'sample' ? el('p', { class: 'muted' }, '샘플 상품이라 구매 링크가 없습니다.') : https(o.url) && el('a', { class: 'buy', href: o.url, target: '_blank', rel: o.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer' },
       o.affiliate ? `${o.label}에서 구매하기 (제휴 링크)` : `${o.label}에서 가격 보기`)));
   d.replaceChildren(el('p', { class: 'disclosure' }, document.querySelector('header .disclosure').textContent), el('button', { type: 'button', class: 'close', 'aria-label': '닫기', onclick: () => d.close() }, '✕'), el('h2', {}, item.name), ...sections);
   if (!d.open) d.showModal();
 }
 
-$('#detail').addEventListener('close', () => window.history.replaceState(null, '', location.pathname + location.search));
+$('#detail').addEventListener('close', () => {
+  if (!location.hash) return;   // 뒤로가기로 닫힌 경우
+  if (pushed) window.history.back(); else window.history.replaceState(null, '', location.pathname + location.search);
+  pushed = false;
+});
 addEventListener('hashchange', route);
 $('#q').addEventListener('input', render);
 $('#sort').addEventListener('change', render);
@@ -93,6 +98,9 @@ $('#sort').addEventListener('change', render);
 try {
   const get = async p => { const r = await fetch(p); if (!r.ok) throw new Error(r.status); return r.json(); };
   [db, history] = await Promise.all([get('data/products.json'), get('data/history.json')]);
+  if (db.mode === 'live') db.items = db.items
+    .map(i => ({ ...i, offers: Object.fromEntries(Object.entries(i.offers).filter(([, o]) => Date.now() - Date.parse(o.updatedAt) < STALE_MS)) }))
+    .filter(i => Object.keys(i.offers).length);
   if (db.mode === 'sample') { $('#notice').hidden = false; $('#notice').textContent = '지금 보이는 상품과 가격은 화면 확인용 샘플입니다. 실제 판매 가격이 아닙니다.'; }
   $('#updated').textContent = `마지막 갱신 ${when(db.updatedAt)}`;
   render(); route();

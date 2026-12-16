@@ -12,9 +12,9 @@ let n = 7;
 const rand = () => (n = (n * 48271) % 2147483647) / 2147483647;   // 실행마다 같은 값
 
 const items = picks.map((seed, i) => {
-  const [pid, label] = [['coupang', '쿠팡'], ['aliexpress', '알리'], ['naver', '네이버']][i % 3];
+  const [pid, label] = [['coupang', '쿠팡'], ['aliexpress', '알리']][i % 2];
   const base = Math.round((5000 + rand() * 25000) / 100) * 100;
-  const key = `${seed.id}:${pid}`;
+  const key = `${seed.id}:${pid}:sample-${i}`;
   let points = [], price = base;
   for (let d = 29; d >= 0; d--) {
     price = Math.round(base * (0.88 + rand() * 0.24) / 100) * 100;
@@ -22,12 +22,12 @@ const items = picks.map((seed, i) => {
     points = addPoint(points, kstDay(new Date(now - d * 864e5)), price);
   }
   history[key] = points;
-  const originalPrice = i % 3 === 1 ? Math.round(base * 1.35 / 100) * 100 : undefined;
+  const originalPrice = pid === 'aliexpress' ? Math.round(base * 1.35 / 100) * 100 : undefined;
   return {
     id: seed.id, name: seed.keyword, category: seed.category,
     offers: { [pid]: {
       productId: `sample-${i}`, title: `[샘플] ${seed.keyword}`, price, originalPrice, image: '',
-      url: `https://example.com/sample/${seed.id}`, label, affiliate: pid !== 'naver',
+      url: `https://example.com/sample/${seed.id}`, label, affiliate: true,
       updatedAt: now.toISOString(), ...stats(points, price, originalPrice),
     } },
   };
