@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>실속한컷 특가 레이더</title>
+<meta name="description" content="실속한컷이 고른 생활·차량·IT 꿀템 가격 추이">
+<meta name="theme-color" content="#ff6b57">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="disclosure">이 페이지는 쿠팡 파트너스 등 제휴 마케팅 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+  <h1>🛒⚡ 실속한컷 특가 레이더</h1>
+</header>
+<main>
+  <p id="notice" class="notice" hidden></p>
+  <div id="chips" class="chips" role="group" aria-label="카테고리"></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="상품 검색" aria-label="상품 검색">
+    <select id="sort" aria-label="정렬">
+      <option value="discount">할인율순</option>
+      <option value="price">최저가순</option>
+      <option value="recent">최근 갱신순</option>
+    </select>
+  </div>
+  <p id="updated" class="muted"></p>
+  <ul id="grid" class="grid"></ul>
+</main>
+<dialog id="detail" aria-label="상품 상세"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

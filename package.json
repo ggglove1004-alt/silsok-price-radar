@@ -1,0 +1,1 @@
+{"name":"silsok-price-radar","private":true,"type":"module","scripts":{"test":"node --test","serve":"node scripts/serve.mjs","sample":"node scripts/sample.mjs","update":"node scripts/update.mjs"}}

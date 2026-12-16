@@ -1,0 +1,702 @@
+[
+ {
+  "id": "life-001",
+  "category": "생활꿀템",
+  "keyword": "압축팩",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-002",
+  "category": "생활꿀템",
+  "keyword": "틈새수납장",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-003",
+  "category": "생활꿀템",
+  "keyword": "문풍지",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-004",
+  "category": "생활꿀템",
+  "keyword": "창문 단열필름",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-005",
+  "category": "생활꿀템",
+  "keyword": "전기요",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-006",
+  "category": "생활꿀템",
+  "keyword": "온수매트 커버",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-007",
+  "category": "생활꿀템",
+  "keyword": "USB 손난로",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-008",
+  "category": "생활꿀템",
+  "keyword": "발열 방석",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-009",
+  "category": "생활꿀템",
+  "keyword": "가습기 필터",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-010",
+  "category": "생활꿀템",
+  "keyword": "제습제",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-011",
+  "category": "생활꿀템",
+  "keyword": "실리콘 지퍼백",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-012",
+  "category": "생활꿀템",
+  "keyword": "음식물 밀폐용기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-013",
+  "category": "생활꿀템",
+  "keyword": "싱크대 거름망",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-014",
+  "category": "생활꿀템",
+  "keyword": "주방 선반",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-015",
+  "category": "생활꿀템",
+  "keyword": "냉장고 정리 트레이",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-016",
+  "category": "생활꿀템",
+  "keyword": "행주 물티슈",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-017",
+  "category": "생활꿀템",
+  "keyword": "자동 센서 휴지통",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-018",
+  "category": "생활꿀템",
+  "keyword": "보풀 제거기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-019",
+  "category": "생활꿀템",
+  "keyword": "돌돌이 테이프 클리너",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-020",
+  "category": "생활꿀템",
+  "keyword": "샤워기 필터",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-021",
+  "category": "생활꿀템",
+  "keyword": "절수 샤워헤드",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-022",
+  "category": "생활꿀템",
+  "keyword": "욕실 규조토 매트",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-023",
+  "category": "생활꿀템",
+  "keyword": "신발 건조기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-024",
+  "category": "생활꿀템",
+  "keyword": "빨래 건조대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-025",
+  "category": "생활꿀템",
+  "keyword": "다용도 S고리",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-026",
+  "category": "생활꿀템",
+  "keyword": "무타공 선반",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-027",
+  "category": "생활꿀템",
+  "keyword": "전선 정리함",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-028",
+  "category": "생활꿀템",
+  "keyword": "멀티탭",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-029",
+  "category": "생활꿀템",
+  "keyword": "LED 센서등",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "life-030",
+  "category": "생활꿀템",
+  "keyword": "대기전력 차단 콘센트",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-001",
+  "category": "차량꿀템",
+  "keyword": "성에 제거 스크래퍼",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-002",
+  "category": "차량꿀템",
+  "keyword": "앞유리 성에 방지 커버",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-003",
+  "category": "차량꿀템",
+  "keyword": "차량용 열선시트",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-004",
+  "category": "차량꿀템",
+  "keyword": "핸들 커버",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-005",
+  "category": "차량꿀템",
+  "keyword": "차량용 거치대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-006",
+  "category": "차량꿀템",
+  "keyword": "차량용 고속충전기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-007",
+  "category": "차량꿀템",
+  "keyword": "트렁크 정리함",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-008",
+  "category": "차량꿀템",
+  "keyword": "차량 틈새 수납 포켓",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-009",
+  "category": "차량꿀템",
+  "keyword": "차량용 방향제",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-010",
+  "category": "차량꿀템",
+  "keyword": "와이퍼 블레이드",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-011",
+  "category": "차량꿀템",
+  "keyword": "발수 코팅제",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-012",
+  "category": "차량꿀템",
+  "keyword": "김서림 방지제",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-013",
+  "category": "차량꿀템",
+  "keyword": "타이어 공기압 게이지",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-014",
+  "category": "차량꿀템",
+  "keyword": "휴대용 에어펌프",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-015",
+  "category": "차량꿀템",
+  "keyword": "차량용 청소기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-016",
+  "category": "차량꿀템",
+  "keyword": "세차 타월",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-017",
+  "category": "차량꿀템",
+  "keyword": "차량 햇빛 가리개",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-018",
+  "category": "차량꿀템",
+  "keyword": "주차 번호판",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-019",
+  "category": "차량꿀템",
+  "keyword": "문콕 방지 패드",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-020",
+  "category": "차량꿀템",
+  "keyword": "차량용 컵홀더",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-021",
+  "category": "차량꿀템",
+  "keyword": "차량용 휴지통",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-022",
+  "category": "차량꿀템",
+  "keyword": "차량용 목쿠션",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-023",
+  "category": "차량꿀템",
+  "keyword": "점프 스타터",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-024",
+  "category": "차량꿀템",
+  "keyword": "차량 비상 탈출 망치",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "car-025",
+  "category": "차량꿀템",
+  "keyword": "스노우 스프레이 체인",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-001",
+  "category": "스마트폰·IT",
+  "keyword": "C타입 케이블",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-002",
+  "category": "스마트폰·IT",
+  "keyword": "3in1 충전 케이블",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-003",
+  "category": "스마트폰·IT",
+  "keyword": "GaN 충전기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-004",
+  "category": "스마트폰·IT",
+  "keyword": "보조배터리 10000mAh",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-005",
+  "category": "스마트폰·IT",
+  "keyword": "맥세이프 보조배터리",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-006",
+  "category": "스마트폰·IT",
+  "keyword": "무선 충전 패드",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-007",
+  "category": "스마트폰·IT",
+  "keyword": "휴대폰 거치대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-008",
+  "category": "스마트폰·IT",
+  "keyword": "태블릿 거치대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-009",
+  "category": "스마트폰·IT",
+  "keyword": "블루투스 리시버",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-010",
+  "category": "스마트폰·IT",
+  "keyword": "USB 허브",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-011",
+  "category": "스마트폰·IT",
+  "keyword": "카드 리더기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-012",
+  "category": "스마트폰·IT",
+  "keyword": "마이크로 SD카드",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-013",
+  "category": "스마트폰·IT",
+  "keyword": "무선 마우스",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-014",
+  "category": "스마트폰·IT",
+  "keyword": "마우스 패드",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-015",
+  "category": "스마트폰·IT",
+  "keyword": "키보드 팜레스트",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-016",
+  "category": "스마트폰·IT",
+  "keyword": "노트북 거치대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-017",
+  "category": "스마트폰·IT",
+  "keyword": "모니터 받침대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-018",
+  "category": "스마트폰·IT",
+  "keyword": "웹캠 가리개",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-019",
+  "category": "스마트폰·IT",
+  "keyword": "케이블 정리 클립",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-020",
+  "category": "스마트폰·IT",
+  "keyword": "휴대폰 방수팩",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-021",
+  "category": "스마트폰·IT",
+  "keyword": "링라이트",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-022",
+  "category": "스마트폰·IT",
+  "keyword": "셀카 삼각대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-023",
+  "category": "스마트폰·IT",
+  "keyword": "이어폰 케이스",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-024",
+  "category": "스마트폰·IT",
+  "keyword": "액정 클리너",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "it-025",
+  "category": "스마트폰·IT",
+  "keyword": "OTG 젠더",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-001",
+  "category": "가전소품",
+  "keyword": "미니 가습기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-002",
+  "category": "가전소품",
+  "keyword": "탁상용 히터",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-003",
+  "category": "가전소품",
+  "keyword": "무선 핸디청소기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-004",
+  "category": "가전소품",
+  "keyword": "전동 청소솔",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-005",
+  "category": "가전소품",
+  "keyword": "전동 거품기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-006",
+  "category": "가전소품",
+  "keyword": "텀블러 세척기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-007",
+  "category": "가전소품",
+  "keyword": "전동 병따개",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-008",
+  "category": "가전소품",
+  "keyword": "음식물 진공 포장기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-009",
+  "category": "가전소품",
+  "keyword": "디지털 주방저울",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-010",
+  "category": "가전소품",
+  "keyword": "요리용 온도계",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-011",
+  "category": "가전소품",
+  "keyword": "무선 LED 무드등",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-012",
+  "category": "가전소품",
+  "keyword": "클립형 선풍기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-013",
+  "category": "가전소품",
+  "keyword": "목 선풍기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-014",
+  "category": "가전소품",
+  "keyword": "칫솔 살균기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-015",
+  "category": "가전소품",
+  "keyword": "칫솔 건조 거치대",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-016",
+  "category": "가전소품",
+  "keyword": "휴대용 다리미",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-017",
+  "category": "가전소품",
+  "keyword": "전기 포트",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-018",
+  "category": "가전소품",
+  "keyword": "계란찜기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-019",
+  "category": "가전소품",
+  "keyword": "미니 믹서기",
+  "min": 3000,
+  "max": 40000
+ },
+ {
+  "id": "gadget-020",
+  "category": "가전소품",
+  "keyword": "USB 발열 장갑",
+  "min": 3000,
+  "max": 40000
+ }
+]
