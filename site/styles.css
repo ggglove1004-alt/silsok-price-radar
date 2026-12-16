@@ -2,6 +2,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#fff8f6;color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 header{position:sticky;top:0;z-index:2;background:var(--coral);color:#fff}
+dialog .disclosure{position:sticky;top:-16px;margin:-16px -16px 8px}
 .disclosure{margin:0;padding:calc(6px + env(safe-area-inset-top)) 12px 6px;background:#fff3cd;color:#5c4400;font-size:12px;font-weight:600}
 h1{margin:0;padding:10px 12px;font-size:18px}
 main{max-width:960px;margin:0 auto;padding:12px}

@@ -81,7 +81,7 @@ function route() {
     el('p', { class: 'muted' }, `${when(o.updatedAt)} 갱신 시점 기준이며 실제 가격과 다를 수 있습니다.`),
     https(o.url) && el('a', { class: 'buy', href: o.url, target: '_blank', rel: o.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer' },
       o.affiliate ? `${o.label}에서 구매하기 (제휴 링크)` : `${o.label}에서 가격 보기`)));
-  d.replaceChildren(el('button', { type: 'button', class: 'close', 'aria-label': '닫기', onclick: () => d.close() }, '✕'), el('h2', {}, item.name), ...sections);
+  d.replaceChildren(el('p', { class: 'disclosure' }, document.querySelector('header .disclosure').textContent), el('button', { type: 'button', class: 'close', 'aria-label': '닫기', onclick: () => d.close() }, '✕'), el('h2', {}, item.name), ...sections);
   if (!d.open) d.showModal();
 }
 
